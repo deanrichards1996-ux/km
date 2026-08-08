@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: knowledge-pdf-stamping-service
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 8080
+      - key: STAMPING_SERVICE_KEY
+        sync: false
+      - key: GOOGLE_SERVICE_ACCOUNT_JSON
+        sync: false
+      - key: MAIN_SPREADSHEET_ID
+        value: 1HA5j-kteoumlHf0QZwL81e86aW-KshJPtlmZDshiTjk
+      - key: DOCUMENTS_SHEET
+        value: Documents
+      - key: ROUTING_LOGS_SHEET
+        value: RoutingLogs
+      - key: STAMPED_OUTPUT_FOLDER_ID
+        sync: false
+      - key: RECORDS_WORKSPACE_CALLBACK_URL
+        sync: false
+      - key: RECORDS_WORKSPACE_CALLBACK_SECRET
+        sync: false

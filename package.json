@@ -1,0 +1,17 @@
+{
+  "name": "knowledge-pdf-stamping-service",
+  "version": "1.0.0",
+  "description": "Dedicated PDF stamping backend for KNOWLEDGE Portal.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "googleapis": "^140.0.1",
+    "pdf-lib": "^1.17.1"
+  }
+}
